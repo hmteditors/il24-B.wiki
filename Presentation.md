@@ -52,7 +52,7 @@ It is athetized because it has been transferred from the works of Hesiod by some
 
 “shame, which greatly harms men and also benefits them” (Glenn W. Most, 2006)
 
-cf. γίνεται. ἥ τ' ἄνδρας μέγα σίνεται. ἠδ' ὀνίνησι· (msA, 311v: Iliad 24.45)
+cf. ... οὐδέ οἱ αἰδὼς / γίνεται. ἥ τ' ἄνδρας μέγα σίνεται. ἠδ' ὀνίνησι· (msA, 311v)
 
 ---
 
