@@ -55,10 +55,12 @@ Venetus A, 311v
 
 ... For in Hesiod, it is used proverbially. There it really makes sense, when shame sometimes confers benefit and sometimes harm. It is necessary to supply the word "ἐστίν" from without so that the line would be "οὐδέ οἱ αἰδώς ἐστί," and the sentence is complete.”
 
-
+<!--
 ![First quote][q1]
 
 [q1]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.778,0.497,0.112,0.021&WID=9000&CVT=JPEG
+
+-->
 
 ---
 
@@ -88,6 +90,12 @@ Venetus A, 311v
 “Some others were aspirating the "ἡ δὲ" so that the shame has a double nature, one being harmful and one helpful. And so, even Euripides understood it thus, when he said that there is double shame. When there is only one shame, it is possible that it is sometimes helpful, and sometimes harmful.”
 
 <!-- Dindorf 1925: [γίγνεται, ἥ τ' ἄνδρας μέγα σίνεται ἠδ' ὀνίνησιν.] -->
+
+---
+
+![name][abbreviation]
+
+[abbreviation]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.759,0.5165,0.105,0.0195&WID=9000&CVT=JPEG
 
 ---
 
