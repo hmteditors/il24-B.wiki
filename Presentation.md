@@ -10,12 +10,11 @@ Venetus A, 311v
 
 ---
 
+![Venetus A, 311 verso][311v]
 
-![Our page][1]
+[311v]: http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA311VN-0813 
 
-
-[1]: http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA311VN-0813 
-
+311v
 
 ---
 
