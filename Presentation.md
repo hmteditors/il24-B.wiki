@@ -93,15 +93,19 @@ Venetus A, 311v
 
 ---
 
+##Lemma vs Text
+
 ![Second lemma][l6]
 
 [l6]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.216,0.7432,0.105,0.015&WID=9000&CVT=JPEG
 
-**ἡ δ' ὀνίνῃσι.**
+Lemma: **ἡ δ' ὀνίνῃσι.**
 
 ![name][abbreviation]
 
 [abbreviation]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.759,0.5165,0.105,0.0195&WID=9000&CVT=JPEG
+
+Text
 
 ---
 
