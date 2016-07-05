@@ -34,15 +34,15 @@ Lemma: **γίνεται ἥ τ' ἄνδρας:**
 
 ---
 
-ἀθετεῖται ὅτι ἐκ τῶν Ησιόδου μετενήνεκται ὑπό τινος νομίσαντος ἐλλείπειν τον λόγον καὶ γὰρ τοῖς ὑποκειμένοις ἐναντιόν τι πεποίηκεν. εἰ γὰρ βλάπτ*ει* ἡ αιδως, εὔλογον Άχιλλεὺς ἀναιδέστατος βούλοιτο εἶναι· 
+ἀθετεῖται ὅτι ἐκ τῶν Ησιόδου μετενήνεκται ὑπό τινος νομίσαντος ἐλλείπειν τον λόγον καὶ γὰρ τοῖς ὑποκειμένοις ἐναντιόν τι πεποίηκεν. εἰ γὰρ βλάπτ*ει* ἡ αιδως, εὔλογον Άχιλλεὺς ἀναιδέστατος βούλοιτο εἶναι· [...]
 
-“It is athetized because it has been transferred from the works of Hesiod by someone thinking that the sentence is incomplete. He has made something contradictory to the theme. For if the shame is harmful, logically Achilles would want to be entirely without shame. ...
+“It is athetized because it has been transferred from the works of Hesiod by someone thinking that the sentence is incomplete. He has made something contradictory to the theme. For if the shame is harmful, logically Achilles would want to be entirely without shame. [...]
 
 ---
 
-παρα μεν γὰρ Ησιοδῳ γνωμικως εκεῖ γὰρ ὄν τι λόχον ἔχει τῆς αιδοῦς ποτὲ μὲν ωφελίαν περιποιουσης ποτὲ δὲ βλάβην. δεῖ δὲ εξωθ*εν* προς ὑπακοῦσαι τὸ ἐστὶν ἵν ᾗ, οὐδέ οἱ αἰδώς ἐστὶ καὶ πλήρης ὁ λόγος ⁑
+[...] παρα μεν γὰρ Ησιοδῳ γνωμικως εκεῖ γὰρ ὄν τι λόχον ἔχει τῆς αιδοῦς ποτὲ μὲν ωφελίαν περιποιουσης ποτὲ δὲ βλάβην. δεῖ δὲ εξωθ*εν* προς ὑπακοῦσαι τὸ ἐστὶν ἵν ᾗ, οὐδέ οἱ αἰδώς ἐστὶ καὶ πλήρης ὁ λόγος ⁑
 
-... For in Hesiod, it is used proverbially. There it really makes sense, when shame sometimes confers benefit and sometimes harm. It is necessary to supply the word "ἐστίν" from without so that the line would be "οὐδέ οἱ αἰδώς ἐστί," and the sentence is complete.”
+[...] For in Hesiod, it is used proverbially. There it really makes sense, when shame sometimes confers benefit and sometimes harm. It is necessary to supply the word "ἐστίν" from without so that the line would be "οὐδέ οἱ αἰδώς ἐστί," and the sentence is complete.”
 
 ---
 
@@ -60,7 +60,7 @@ Lemma: **γίνεται ἥ τ' ἄνδρας:**
 
 “shame, which greatly harms men and also benefits them” (Glenn W. Most, 2006)
 
-*cf.* ... οὐδέ οἱ αἰδὼς / γίνεται. ἥ τ' ἄνδρας μέγα σίνεται. ἠδ' ὀνίνησι· (msA, 311v)
+*cf.* [...] οὐδέ οἱ αἰδὼς / γίνεται. ἥ τ' ἄνδρας μέγα σίνεται. ἠδ' ὀνίνησι· (msA, 311v)
 
 ---
 
