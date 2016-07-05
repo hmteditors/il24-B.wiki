@@ -7,24 +7,23 @@ Bart Bijvoets
 *Iliad*, 24.45
 Venetus A, 311v
 
-
-
-
-
 ---
 
-![*Iliad*, 24.45][24.45]
+![*Iliad*, 24.45][45]
 
-[24.45]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.435,0.5143,0.439,0.0293&WID=9000&CVT=JPEG
+[45]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.435,0.5143,0.439,0.0293&WID=9000&CVT=JPEG
 
 γίνεται. ἥ τ' ἄνδρας μέγα σίνεται. ἠδ' ὀνίνησι·
 
 ---
 
-##Scholion
+##First scholion
+
+[First lemma][b5]
+
+[b5]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.197,0.6156,0.152,0.0158&WID=9000&CVT=JPEG
 
 *γίνεται ἥ τ' ἄνδρας:*
-[http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.197,0.6156,0.152,0.0158&WID=9000&CVT=JPEG]
 
 ἀθετεῖται ὅτι ἐκ τῶν Ησιόδου μετενήνεκται ὑπό τινος νομίσαντος ἐλλείπειν τον λόγον καὶ γὰρ τοῖς ὑποκειμένοις ἐναντιόν τι πεποίηκεν. εἰ γὰρ βλάπτ*ει* ἡ αιδως, εὔλογον Άχιλλεὺς ἀναιδέστατος βούλοιτο εἶναι· παρα μεν γὰρ Ησιοδῳ γνωμικως εκεῖ γὰρ ὄντι λόχον ἔχει τῆς αιδοῦς ποτὲ μὲν ωφελίαν περιποιουσης ποτὲ δὲ βλάβην. δεῖ δὲ εξωθ*εν* προς ὑπακοῦσαι τὸ ἐστὶν ἵν ᾗ, οὐδέ οἱ αἰδώς ἐστὶ καὶ πλήρης ὁ λόγος ⁑
 
@@ -35,6 +34,10 @@ Venetus A, 311v
 ---
 
 ##Second scholion
+
+![Second lemma][b6]
+
+[b6]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.216,0.7432,0.105,0.015&WID=9000&CVT=JPEG
 
 *ἡ δ' ὀνίνῃσι.*
 τινὲς ἐδάσυναν τὸ ἡ δὲ ἵνα ἡ αιδῶς διττὴ ὑπάρχη ἡ μὲν βλαπτουσ*ει*· ἡ δὲ ὠφελοῦσα ουτ*ως* δὲ και Εὐριπιδ*ης* ἐξεδέξατο εἰπῶν διττὰς εἶναι αἰδοὺς δύναιτο δ' ἂν ἡ αυτὴ οῦσα πῇ μεν ὠφελιμος *εῖναι* πῇ δὲ βλαβερά ⁑
