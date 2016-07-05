@@ -6,10 +6,11 @@ Bart Bijvoets
 
 <!-- comment -->
 
-*Iliad*, 24.45
-Venetus A, 311v
-
 ---
+
+##*Iliad*, 24.45
+
+Venetus A, 311v
 
 ![*Iliad*, 24.45][45]
 
