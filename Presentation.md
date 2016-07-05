@@ -70,6 +70,6 @@ cf. ... οὐδέ οἱ αἰδὼς / γίνεται. ἥ τ' ἄνδρας μ�
 
 τινὲς ἐδάσυναν τὸ ἡδὲ ἵνα ἡ αιδῶς διττὴ ὑπάρχη ἡ μὲν βλαπτουσ*ει*· ἡ δὲ ὠφελοῦσα ουτ*ως* δὲ και Εὐριπιδ*ης* ἐξεδέξατο εἰπῶν διττὰς εἶναι αἰδοὺς δύναιτο δ' ἂν ἡ αυτὴ οῦσα πῇ μεν ὠφελιμος *εῖναι* πῇ δὲ βλαβερά ⁑
 
-Some others were aspirating the "ἡδὲ" so that the double shame may be taken as on the one hand being harmful and on the other helpful. And so, even Euripides understood it thus, having said that there is double shame. The same (shame), being helpful on the one hand, may be able to be harmful on the other.
+Some others were aspirating the "ἡδὲ" so that the shame has a double nature, one being harmful and one helpful. And so, even Euripides understood it thus, when he said that there is double shame. When there is only one shame, it is possible that it is sometimes helpful, and sometimes harmful.
 
 <!-- Dindorf 1925: [γίγνεται, ἥ τ' ἄνδρας μέγα σίνεται ἠδ' ὀνίνησιν.] -->
