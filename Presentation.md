@@ -36,10 +36,11 @@ Venetus A, 311v
 
 It is athetized because it has been transferred from the works of Hesiod by someone thinking that the sentence is incomplete. He has made something opposite to the theme. For if the shame is harmful, logically Achilles would want to be entirely without shame. For in Hesiod, gnomically, there he has the sense being something of shame sometimes creating help and sometimes harm. It is necessary to supply the word "ἐστίν" from without so that the line would be "οὐδέ οἱ αἰδώς ἐστί" and the argument complete.
 
+<!--
 ![First quote][q1]
 
 [q1]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.778,0.497,0.112,0.021&WID=9000&CVT=JPEG
-
+-->
 
 ---
 
