@@ -10,7 +10,7 @@ Venetus A, 311v
 
 ---
 
-[Our page][311v]
+![Our page][311v]
 
 [311v]: http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA311VN-0813
 
