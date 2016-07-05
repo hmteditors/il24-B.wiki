@@ -110,12 +110,8 @@ Text: **ἠδ' ὀνίνησι·**
 
 ## Where would you go next?
 
-- Similar situations of intertextual lines possible in unpublished scholia
+- A study of lines common with those in other works
 - A study of multiforms in differing lemmata
-- A study of multiple lemmata referring to similar or overlapping material on the same line
-
-- lemma
-- multiple lemmata on same line
-
+- A study of multiple lemmata referring to overlapping material on the same line
 
 ---
