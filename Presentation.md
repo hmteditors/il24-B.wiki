@@ -4,17 +4,9 @@ Zachary David Sowerby & Bart Bijvoets
 
 <!-- ##*Iliad*, 24.45 -->
 
-Venetus A, 311v
+[Venetus A, 311v](http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA311VN-0813)
 
 *Iliad*, 24.45
-
----
-
-![Venetus A, 311 verso][311v]
-
-[311v]: http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA311VN-0813 
-
-311v
 
 ---
 
