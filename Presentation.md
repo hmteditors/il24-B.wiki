@@ -105,7 +105,7 @@ Lemma: **ἡ δ' ὀνίνῃσι.**
 
 [abbreviation]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.759,0.5165,0.105,0.0195&WID=9000&CVT=JPEG
 
-Text
+Text: **ἠδ' ὀνίνησι·**
 
 ---
 
