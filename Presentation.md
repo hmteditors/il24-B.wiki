@@ -46,7 +46,9 @@ Venetus A, 311v
 ##Hesiod
 
 *Works and Days*, 318
+
 αἰδώς, ἥ τ' ἄνδρας μέγα σίνεται ἠδ' ὀνίνησιν·
+
 “shame, which greatly harms men and also benefits them” (Glenn W. Most, 2006)
 
-Dindorf 1925: [γίγνεται, ἥ τ' ἄνδρας μέγα σίνεται ἠδ' ὀνίνησιν.]
+<!-- Dindorf 1925: [γίγνεται, ἥ τ' ἄνδρας μέγα σίνεται ἠδ' ὀνίνησιν.] -->
