@@ -27,7 +27,7 @@ Venetus A, 311v
 
 ἀθετεῖται ὅτι ἐκ τῶν Ησιόδου μετενήνεκται ὑπό τινος νομίσαντος ἐλλείπειν τον λόγον καὶ γὰρ τοῖς ὑποκειμένοις ἐναντιόν τι πεποίηκεν. εἰ γὰρ βλάπτ*ει* ἡ αιδως, εὔλογον Άχιλλεὺς ἀναιδέστατος βούλοιτο εἶναι· παρα μεν γὰρ Ησιοδῳ γνωμικως εκεῖ γὰρ ὄντι λόχον ἔχει τῆς αιδοῦς ποτὲ μὲν ωφελίαν περιποιουσης ποτὲ δὲ βλάβην. δεῖ δὲ εξωθ*εν* προς ὑπακοῦσαι τὸ ἐστὶν ἵν ᾗ, οὐδέ οἱ αἰδώς ἐστὶ καὶ πλήρης ὁ λόγος ⁑
 
-It is athetized because it has been transferred from the works of Hesiod by someone thinking that the sentence is incomplete. He has made something opposite to the theme. For if the shame is harmful, logically Achilles would want to be entirely without shame. For in Hesiod, gnomically, there he has the sense being something of shame sometimes creating help and sometimes harm. It is necessary to supply the word "ἐστίν" from without so that the line would be "οὐδέ οἱ αἰδώς ἐστὶ" and the argument complete.
+It is athetized because it has been transferred from the works of Hesiod by someone thinking that the sentence is incomplete. He has made something opposite to the theme. For if the shame is harmful, logically Achilles would want to be entirely without shame. For in Hesiod, gnomically, there he has the sense being something of shame sometimes creating help and sometimes harm. It is necessary to supply the word "ἐστίν" from without so that the line would be "οὐδέ οἱ αἰδώς ἐστί" and the argument complete.
 
 ![First quote][q1]
 
