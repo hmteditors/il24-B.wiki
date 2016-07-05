@@ -6,7 +6,7 @@ Zachary David Sowerby & Bart Bijvoets
 
 Venetus A, 311v
 
-*Iliad*,24.45
+*Iliad*, 24.45
  
 ---
 
@@ -30,6 +30,8 @@ Lemma: **γίνεται ἥ τ' ἄνδρας:**
 
 [B5]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.221,0.6171,0.526,0.1269&WID=9000&CVT=JPEG
 
+<!-- Dindorf 1925: [γίγνεται, ἥ τ' ἄνδρας μέγα σίνεται ἠδ' ὀνίνησιν.] -->
+
 ---
 
 ἀθετεῖται ὅτι ἐκ τῶν Ησιόδου μετενήνεκται ὑπό τινος νομίσαντος ἐλλείπειν τον λόγον καὶ γὰρ τοῖς ὑποκειμένοις ἐναντιόν τι πεποίηκεν. εἰ γὰρ βλάπτ*ει* ἡ αιδως, εὔλογον Άχιλλεὺς ἀναιδέστατος βούλοιτο εἶναι· 
@@ -42,14 +44,13 @@ Lemma: **γίνεται ἥ τ' ἄνδρας:**
 
 ... For in Hesiod, it is used proverbially. There it really makes sense, when shame sometimes confers benefit and sometimes harm. It is necessary to supply the word "ἐστίν" from without so that the line would be "οὐδέ οἱ αἰδώς ἐστί," and the sentence is complete.”
 
+---
+
 <!--
 ![First quote][q1]
 
 [q1]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.778,0.497,0.112,0.021&WID=9000&CVT=JPEG
-
 -->
-
----
 
 ##Hesiod
 
@@ -67,18 +68,13 @@ Lemma: **γίνεται ἥ τ' ἄνδρας:**
 
 ![Second scholion][B6]
 
-
-
 [B6]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.225,0.7312,0.652,0.0398&WID=9000&CVT=JPEG
-
 
 ---
 
 τινὲς ἐδάσυναν τὸ ἡ δὲ ἵνα ἡ αιδῶς διττὴ ὑπάρχη ἡ μὲν βλαπτουσ*ει*· ἡ δὲ ὠφελοῦσα ουτ*ως* δὲ και Εὐριπιδ*ης* ἐξεδέξατο εἰπῶν διττὰς εἶναι αἰδοὺς δύναιτο δ' ἂν ἡ αυτὴ οῦσα πῇ μεν ὠφελιμος *εῖναι* πῇ δὲ βλαβερά ⁑
 
 “Some others were aspirating the "ἡ δὲ" so that the shame has a double nature, one being harmful and one helpful. And so, even Euripides understood it thus, when he said that there is double shame. When there is only one shame, it is possible that it is sometimes helpful, and sometimes harmful.”
-
-<!-- Dindorf 1925: [γίγνεται, ἥ τ' ἄνδρας μέγα σίνεται ἠδ' ὀνίνησιν.] -->
 
 ---
 
@@ -109,6 +105,6 @@ Text: **ἠδ' ὀνίνησι·**
 
 ## Where would you go next?
 
-- A study of lines common with those in other works
-- A study of multiforms in differing lemmata
-- A study of multiple lemmata referring to overlapping material on the same line
+- Search for lines common with those in other works
+- Search for multiforms in differing lemmata
+- Search for multiple lemmata referring to overlapping material on the same line
