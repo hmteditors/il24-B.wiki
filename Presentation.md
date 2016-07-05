@@ -14,21 +14,25 @@ Venetus A, 311v
 
 [45]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.435,0.5143,0.439,0.0293&WID=9000&CVT=JPEG
 
-γίνεται. ἥ τ' ἄνδρας μέγα σίνεται. ἠδ' ὀνίνησι·
+Main text: **γίνεται. ἥ τ' ἄνδρας μέγα σίνεται. ἠδ' ὀνίνησι·**
 
 ![First lemma][l5]
 
 [l5]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.197,0.6156,0.152,0.0158&WID=9000&CVT=JPEG
 
-**γίνεται ἥ τ' ἄνδρας:**
+Lemma: **γίνεται ἥ τ' ἄνδρας:**
 
 ---
+
+##First scholion
 
 ![First scholion][B5]
 
 [B5]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.221,0.6171,0.526,0.1269&WID=9000&CVT=JPEG
 
 ---
+
+##First scholion
 
 ἀθετεῖται ὅτι ἐκ τῶν Ησιόδου μετενήνεκται ὑπό τινος νομίσαντος ἐλλείπειν τον λόγον καὶ γὰρ τοῖς ὑποκειμένοις ἐναντιόν τι πεποίηκεν. εἰ γὰρ βλάπτ*ει* ἡ αιδως, εὔλογον Άχιλλεὺς ἀναιδέστατος βούλοιτο εἶναι· 
 
@@ -48,6 +52,8 @@ Venetus A, 311v
 *cf.* ... οὐδέ οἱ αἰδὼς / γίνεται. ἥ τ' ἄνδρας μέγα σίνεται. ἠδ' ὀνίνησι· (msA, 311v)
 
 ---
+
+##First scholion
 
 παρα μεν γὰρ Ησιοδῳ γνωμικως εκεῖ γὰρ ὄν τι λόχον ἔχει τῆς αιδοῦς ποτὲ μὲν ωφελίαν περιποιουσης ποτὲ δὲ βλάβην. δεῖ δὲ εξωθ*εν* προς ὑπακοῦσαι τὸ ἐστὶν ἵν ᾗ, οὐδέ οἱ αἰδώς ἐστὶ καὶ πλήρης ὁ λόγος ⁑
 
@@ -73,6 +79,7 @@ Venetus A, 311v
 
 ---
 
+##Second scholion
 
 τινὲς ἐδάσυναν τὸ ἡ δὲ ἵνα ἡ αιδῶς διττὴ ὑπάρχη ἡ μὲν βλαπτουσ*ει*· ἡ δὲ ὠφελοῦσα ουτ*ως* δὲ και Εὐριπιδ*ης* ἐξεδέξατο εἰπῶν διττὰς εἶναι αἰδοὺς δύναιτο δ' ἂν ἡ αυτὴ οῦσα πῇ μεν ὠφελιμος *εῖναι* πῇ δὲ βλαβερά ⁑
 
@@ -112,5 +119,3 @@ Text: **ἠδ' ὀνίνησι·**
 - A study of lines common with those in other works
 - A study of multiforms in differing lemmata
 - A study of multiple lemmata referring to overlapping material on the same line
-
----
