@@ -13,11 +13,9 @@ Venetus A, 311v
 
 ---
 
-![illustration][img1]
+![*Iliad*, 24.45][24.45]
 
-
-
-[img1]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.435,0.5143,0.439,0.0293&WID=9000&CVT=JPEG
+[24.45]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.435,0.5143,0.439,0.0293&WID=9000&CVT=JPEG
 
 ---
 
