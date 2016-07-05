@@ -2,13 +2,13 @@
 
 Zachary David Sowerby & Bart Bijvoets
 
-<!-- comment -->
-
----
-
-##*Iliad*, 24.45
+<!-- ##*Iliad*, 24.45 -->
 
 Venetus A, 311v
+
+*Iliad*,24.45
+ 
+---
 
 ![*Iliad*, 24.45][45]
 
@@ -16,15 +16,13 @@ Venetus A, 311v
 
 γίνεται. ἥ τ' ἄνδρας μέγα σίνεται. ἠδ' ὀνίνησι·
 
----
-
-##First scholion
-
 ![First lemma][l5]
 
 [l5]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.197,0.6156,0.152,0.0158&WID=9000&CVT=JPEG
 
 **γίνεται ἥ τ' ἄνδρας:**
+
+---
 
 ![First scholion][B5]
 
