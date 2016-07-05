@@ -40,19 +40,6 @@ Lemma: **γίνεται ἥ τ' ἄνδρας:**
 
 ---
 
-
-##Hesiod
-
-*Works and Days*, 318
-
-αἰδώς, ἥ τ' ἄνδρας μέγα σίνεται ἠδ' ὀνίνησιν·
-
-“shame, which greatly harms men and also benefits them” (Glenn W. Most, 2006)
-
-*cf.* ... οὐδέ οἱ αἰδὼς / γίνεται. ἥ τ' ἄνδρας μέγα σίνεται. ἠδ' ὀνίνησι· (msA, 311v)
-
----
-
 ##First scholion
 
 παρα μεν γὰρ Ησιοδῳ γνωμικως εκεῖ γὰρ ὄν τι λόχον ἔχει τῆς αιδοῦς ποτὲ μὲν ωφελίαν περιποιουσης ποτὲ δὲ βλάβην. δεῖ δὲ εξωθ*εν* προς ὑπακοῦσαι τὸ ἐστὶν ἵν ᾗ, οὐδέ οἱ αἰδώς ἐστὶ καὶ πλήρης ὁ λόγος ⁑
@@ -65,6 +52,18 @@ Lemma: **γίνεται ἥ τ' ἄνδρας:**
 [q1]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.778,0.497,0.112,0.021&WID=9000&CVT=JPEG
 
 -->
+
+---
+
+##Hesiod
+
+*Works and Days*, 318
+
+αἰδώς, ἥ τ' ἄνδρας μέγα σίνεται ἠδ' ὀνίνησιν·
+
+“shame, which greatly harms men and also benefits them” (Glenn W. Most, 2006)
+
+*cf.* ... οὐδέ οἱ αἰδὼς / γίνεται. ἥ τ' ἄνδρας μέγα σίνεται. ἠδ' ὀνίνησι· (msA, 311v)
 
 ---
 
