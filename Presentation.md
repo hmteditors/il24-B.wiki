@@ -1,8 +1,6 @@
 #An Hesiodic verse?
 
-Zachary David Sowerby
-
-Bart Bijvoets
+Zachary David Sowerby & Bart Bijvoets
 
 <!-- comment -->
 
