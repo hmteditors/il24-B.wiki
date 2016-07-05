@@ -7,7 +7,7 @@ Bart Bijvoets
 *Iliad*, 24.45
 Venetus A, 311v
 
-γίνεται. ἥ τ' ἄνδρας μέγα σίνεται. ἠδ' ὀνίνησι·
+
 
 
 
@@ -16,6 +16,8 @@ Venetus A, 311v
 ![*Iliad*, 24.45][24.45]
 
 [24.45]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.435,0.5143,0.439,0.0293&WID=9000&CVT=JPEG
+
+γίνεται. ἥ τ' ἄνδρας μέγα σίνεται. ἠδ' ὀνίνησι·
 
 ---
 
