@@ -7,7 +7,13 @@ Zachary David Sowerby & Bart Bijvoets
 Venetus A, 311v
 
 *Iliad*, 24.45
- 
+
+---
+
+[Our page][311v]
+
+[311v]: http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA311VN-0813
+
 ---
 
 ![*Iliad*, 24.45][45]
@@ -86,9 +92,9 @@ Lemma: **γίνεται ἥ τ' ἄνδρας:**
 
 Lemma: **ἡ δ' ὀνίνῃσι.**
 
-![name][abbreviation]
+![end of 24.45][t2]
 
-[abbreviation]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.759,0.5165,0.105,0.0195&WID=9000&CVT=JPEG
+[t2]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.759,0.5165,0.105,0.0195&WID=9000&CVT=JPEG
 
 Text: **ἠδ' ὀνίνησι·**
 
