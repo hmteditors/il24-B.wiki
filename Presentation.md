@@ -66,15 +66,6 @@ Venetus A, 311v
 
 ##Second scholion
 
-![Second lemma][l6]
-
-[l6]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.216,0.7432,0.105,0.015&WID=9000&CVT=JPEG
-
-**ἡ δ' ὀνίνῃσι.**
-
-
----
-
 ![Second scholion][B6]
 
 
