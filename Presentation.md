@@ -34,7 +34,7 @@ Venetus A, 311v
 
 ἀθετεῖται ὅτι ἐκ τῶν Ησιόδου μετενήνεκται ὑπό τινος νομίσαντος ἐλλείπειν τον λόγον καὶ γὰρ τοῖς ὑποκειμένοις ἐναντιόν τι πεποίηκεν. εἰ γὰρ βλάπτ*ει* ἡ αιδως, εὔλογον Άχιλλεὺς ἀναιδέστατος βούλοιτο εἶναι· παρα μεν γὰρ Ησιοδῳ γνωμικως εκεῖ γὰρ ὄντι λόχον ἔχει τῆς αιδοῦς ποτὲ μὲν ωφελίαν περιποιουσης ποτὲ δὲ βλάβην. δεῖ δὲ εξωθ*εν* προς ὑπακοῦσαι τὸ ἐστὶν ἵν ᾗ, οὐδέ οἱ αἰδώς ἐστὶ καὶ πλήρης ὁ λόγος ⁑
 
-It is athetized because it has been transferred from the works of Hesiod by someone thinking that the sentence is incomplete. He has made something contradictory to the theme. For if the shame is harmful, logically Achilles would want to be entirely without shame. For in Hesiod, it is used proverbially. There it really makes sense, when shame sometimes confers benefit and sometimes harm. It is necessary to supply the word "ἐστίν" from without so that the line would be "οὐδέ οἱ αἰδώς ἐστί," and the sentence is complete.
+“It is athetized because it has been transferred from the works of Hesiod by someone thinking that the sentence is incomplete. He has made something contradictory to the theme. For if the shame is harmful, logically Achilles would want to be entirely without shame. For in Hesiod, it is used proverbially. There it really makes sense, when shame sometimes confers benefit and sometimes harm. It is necessary to supply the word "ἐστίν" from without so that the line would be "οὐδέ οἱ αἰδώς ἐστί," and the sentence is complete.”
 
 <!--
 ![First quote][q1]
@@ -52,7 +52,7 @@ It is athetized because it has been transferred from the works of Hesiod by some
 
 “shame, which greatly harms men and also benefits them” (Glenn W. Most, 2006)
 
-cf. ... οὐδέ οἱ αἰδὼς / γίνεται. ἥ τ' ἄνδρας μέγα σίνεται. ἠδ' ὀνίνησι· (msA, 311v)
+*cf.* ... οὐδέ οἱ αἰδὼς / γίνεται. ἥ τ' ἄνδρας μέγα σίνεται. ἠδ' ὀνίνησι· (msA, 311v)
 
 ---
 
@@ -70,6 +70,6 @@ cf. ... οὐδέ οἱ αἰδὼς / γίνεται. ἥ τ' ἄνδρας μ�
 
 τινὲς ἐδάσυναν τὸ ἡ δὲ ἵνα ἡ αιδῶς διττὴ ὑπάρχη ἡ μὲν βλαπτουσ*ει*· ἡ δὲ ὠφελοῦσα ουτ*ως* δὲ και Εὐριπιδ*ης* ἐξεδέξατο εἰπῶν διττὰς εἶναι αἰδοὺς δύναιτο δ' ἂν ἡ αυτὴ οῦσα πῇ μεν ὠφελιμος *εῖναι* πῇ δὲ βλαβερά ⁑
 
-Some others were aspirating the "ἡ δὲ" so that the shame has a double nature, one being harmful and one helpful. And so, even Euripides understood it thus, when he said that there is double shame. When there is only one shame, it is possible that it is sometimes helpful, and sometimes harmful.
+“Some others were aspirating the "ἡ δὲ" so that the shame has a double nature, one being harmful and one helpful. And so, even Euripides understood it thus, when he said that there is double shame. When there is only one shame, it is possible that it is sometimes helpful, and sometimes harmful.”
 
 <!-- Dindorf 1925: [γίγνεται, ἥ τ' ἄνδρας μέγα σίνεται ἠδ' ὀνίνησιν.] -->
