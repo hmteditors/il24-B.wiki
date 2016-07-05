@@ -19,9 +19,9 @@ Venetus A, 311v
 
 ##First scholion
 
-![First lemma][b5]
+![First lemma][l5]
 
-[b5]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.197,0.6156,0.152,0.0158&WID=9000&CVT=JPEG
+[l5]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.197,0.6156,0.152,0.0158&WID=9000&CVT=JPEG
 
 *γίνεται ἥ τ' ἄνδρας:*
 
@@ -39,9 +39,9 @@ It is athetized because it has been transferred from the works of Hesiod by some
 
 ##Second scholion
 
-![Second lemma][b6]
+![Second lemma][l6]
 
-[b6]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.216,0.7432,0.105,0.015&WID=9000&CVT=JPEG
+[l6]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.216,0.7432,0.105,0.015&WID=9000&CVT=JPEG
 
 *ἡ δ' ὀνίνῃσι.*
 
