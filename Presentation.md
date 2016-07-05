@@ -102,10 +102,20 @@ Text: **ἠδ' ὀνίνησι·**
 
 ## What's significant?
 
+- First scholiast (Aristarchos?) knew Hesiod
+- Scholia come from different scholiasts
+- In second scholion, evidence of differing textual sources
 
 ---
 
 ## Where would you go next?
+
+- Similar situations of intertextual lines possible in unpublished scholia
+- A study of multiforms in differing lemmata
+- A study of multiple lemmata referring to similar or overlapping material on the same line
+
+- lemma
+- multiple lemmata on same line
 
 
 ---
