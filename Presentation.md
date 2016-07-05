@@ -32,15 +32,11 @@ Lemma: **γίνεται ἥ τ' ἄνδρας:**
 
 ---
 
-##First scholion
-
 ἀθετεῖται ὅτι ἐκ τῶν Ησιόδου μετενήνεκται ὑπό τινος νομίσαντος ἐλλείπειν τον λόγον καὶ γὰρ τοῖς ὑποκειμένοις ἐναντιόν τι πεποίηκεν. εἰ γὰρ βλάπτ*ει* ἡ αιδως, εὔλογον Άχιλλεὺς ἀναιδέστατος βούλοιτο εἶναι· 
 
 “It is athetized because it has been transferred from the works of Hesiod by someone thinking that the sentence is incomplete. He has made something contradictory to the theme. For if the shame is harmful, logically Achilles would want to be entirely without shame. ...
 
 ---
-
-##First scholion
 
 παρα μεν γὰρ Ησιοδῳ γνωμικως εκεῖ γὰρ ὄν τι λόχον ἔχει τῆς αιδοῦς ποτὲ μὲν ωφελίαν περιποιουσης ποτὲ δὲ βλάβην. δεῖ δὲ εξωθ*εν* προς ὑπακοῦσαι τὸ ἐστὶν ἵν ᾗ, οὐδέ οἱ αἰδώς ἐστὶ καὶ πλήρης ὁ λόγος ⁑
 
@@ -77,8 +73,6 @@ Lemma: **γίνεται ἥ τ' ἄνδρας:**
 
 
 ---
-
-##Second scholion
 
 τινὲς ἐδάσυναν τὸ ἡ δὲ ἵνα ἡ αιδῶς διττὴ ὑπάρχη ἡ μὲν βλαπτουσ*ει*· ἡ δὲ ὠφελοῦσα ουτ*ως* δὲ και Εὐριπιδ*ης* ἐξεδέξατο εἰπῶν διττὰς εἶναι αἰδοὺς δύναιτο δ' ἂν ἡ αυτὴ οῦσα πῇ μεν ὠφελιμος *εῖναι* πῇ δὲ βλαβερά ⁑
 
