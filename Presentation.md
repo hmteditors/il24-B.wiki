@@ -105,6 +105,7 @@ Text: **ἠδ' ὀνίνησι·**
 - First scholiast (Aristarchos?) knew the works of Hesiod
 - Scholia come from different scholiasts
 - In second scholion, evidence of differing textual sources
+- Intriguing possibilities for cause of intertextual reference
 
 ---
 
