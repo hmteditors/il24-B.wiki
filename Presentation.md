@@ -24,7 +24,7 @@ Venetus A, 311v
 
 [l5]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.197,0.6156,0.152,0.0158&WID=9000&CVT=JPEG
 
-*γίνεται ἥ τ' ἄνδρας:*
+**γίνεται ἥ τ' ἄνδρας:**
 
 ![First scholion][B5]
 
@@ -62,7 +62,7 @@ Venetus A, 311v
 
 [l6]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.216,0.7432,0.105,0.015&WID=9000&CVT=JPEG
 
-*ἡ δ' ὀνίνῃσι.*
+**ἡ δ' ὀνίνῃσι.**
 
 ![Second scholion][B6]
 
