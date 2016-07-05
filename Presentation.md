@@ -102,7 +102,7 @@ Text: **ἠδ' ὀνίνησι·**
 
 ## What's significant?
 
-- First scholiast (Aristarchos?) knew Hesiod
+- First scholiast (Aristarchos?) knew the works of Hesiod
 - Scholia come from different scholiasts
 - In second scholion, evidence of differing textual sources
 
