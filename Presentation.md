@@ -2,12 +2,14 @@ Zachary David Sowerby
 
 Bart Bijvoets
 
+<!-- comment -->
+
 *Iliad*, 24.45
 Venetus A, 311v
 
 γίνεται. ἥ τ' ἄνδρας μέγα σίνεται. ἠδ' ὀνίνησι·
 
-<!-- comment -->
+
 
 ---
 
