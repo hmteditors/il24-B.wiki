@@ -4,11 +4,11 @@ This week we (Zachary David Sowerby & Bart Bijvoets) worked on [folio 311 *verso
 
 These two scholia comment on line 45, nested in the middle of Apollo's plea to the other Olympians to intervene and stop Achilles from desecrating the body of Hector:
 
-   44 ὡς Ἀχιλεὺς, ἔλεον μὲν ἀπώλεσεν. οὐδέ οἱ αἰδὼς
+>44 ὡς Ἀχιλεὺς, ἔλεον μὲν ἀπώλεσεν. οὐδέ οἱ αἰδὼς
 
-   45 γίνεται. ἥ τ' ἄνδρας μέγα σίνεται. ἠδ' ὀνίνησι·
+>45 γίνεται. ἥ τ' ἄνδρας μέγα σίνεται. ἠδ' ὀνίνησι·
 
-*so has Achilles lost all pity, nor has he shame [45], which harms men greatly and profits them.* (A. T. Murray & W. F. Wyatt)
+>*so has Achilles lost all pity, nor has he shame [45], which harms men greatly and profits them.* (A. T. Murray & W. F. Wyatt)
 
 The first interesting thing we noticed is that there is an identical mark before [the line](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.435,0.5143,0.439,0.0293&WID=9000&CVT=JPEG) in the main text and before [the lemma](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.197,0.6156,0.152,0.0158&WID=9000&CVT=JPEG) of the first scholion.
 
