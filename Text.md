@@ -42,7 +42,7 @@ Lemma: **γίνεται ἥ τ' ἄνδρας:**
 [q1]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.778,0.497,0.112,0.021&WID=9000&CVT=JPEG
 -->
 
-##Hesiod
+###Hesiod
 
 *Works and Days*, 318
 
@@ -62,7 +62,7 @@ Lemma: **γίνεται ἥ τ' ἄνδρας:**
 
 “Some others were aspirating the "ἡ δὲ" so that the shame has a double nature, one being harmful and one helpful. And so, even Euripides understood it thus, when he said that there is double shame. When there is only one shame, it is possible that it is sometimes helpful, and sometimes harmful.”
 
-##Lemma vs Text
+###Lemma vs Text
 
 ![Second lemma][l6]
 
