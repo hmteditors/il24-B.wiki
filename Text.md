@@ -30,7 +30,9 @@ Apparently the scholiast was quite familiar with the works of Hesiod. The Hesiod
 
 > *shame, which greatly harms men and also benefits them* (Glenn W. Most, 2006)
 
+<!--
 *cf.* [...] οὐδέ οἱ αἰδὼς / γίνεται. ἥ τ' ἄνδρας μέγα σίνεται. ἠδ' ὀνίνησι· (msA, 311v)
+-->
 
 ###The second scholion
 
