@@ -2,11 +2,14 @@
 
 This week we (Zachary David Sowerby & Bart Bijvoets) worked on folio 311 *verso* of the Venetus A manuscript during the 2016 Homer Multitext Seminar. This folio contains *Iliad* 24.30-54 and features scholia which we digitally catalogued. We studied two of these scholia in detail and presented our findings during the Seminar. This is the culmination of our study.
 
-The scholia refer to line 45, nested in the middle of Apollo's plea to the other Olympians to intervene and stop Achilles from desecrating the body of Hector; 
+The scholia refer to line 45, nested in the middle of Apollo's plea to the other Olympians to intervene and stop Achilles from desecrating the body of Hector:
 
    44 ὡς Ἀχιλεὺς, ἔλεον μὲν ἀπώλεσεν. οὐδέ οἱ αἰδὼς
 
    45 γίνεται. ἥ τ' ἄνδρας μέγα σίνεται. ἠδ' ὀνίνησι·
+
+*so has Achilles lost all pity, nor has he shame [45], which harms men greatly and profits them.* (A. T. Murray & W. F. Wyatt)
+
 
 
 
