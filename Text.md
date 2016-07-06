@@ -49,6 +49,6 @@ This second scholiast seems to be more even-handed than the first scholiast; the
 Another interesting thing is the fact that the text quoted in [the lemma](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.216,0.7432,0.105,0.015&WID=9000&CVT=JPEG) of this scholion has a rough breathing, whereas [the passage](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.759,0.5165,0.105,0.0195&WID=9000&CVT=JPEG) in the main text has a smooth breathing. The implication is that the scholiast had a different main text than the version of the Venetus A: a clear proof of a multitext.
 
 ###Conclusion
-We have looked at two scholia on a single line in the Venetus A, with several interesting results. Undoubtedly there are many other comparable situations in this manuscript. Furthermore, it would be interesting to look at the same passage in other manuscripts as well and see if there are more scholia preserved on this line.
+We have looked at two scholia on a single line in the Venetus A, with several interesting results. Undoubtedly there are many other comparable situations in this manuscript. Furthermore, it would be interesting to look at the same passage in other manuscripts as well and see if there are other scholia preserved on this line.
 
 *Zachary David Sowerby & Bart Bijvoets*
