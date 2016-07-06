@@ -12,7 +12,7 @@ These two scholia comment on line 45, nested in the middle of Apollo's plea to t
 
 ###The first scholion
 
-The first interesting thing we noticed is that there is an identical mark before [the line](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.435,0.5143,0.439,0.0293&WID=9000&CVT=JPEG) in the main text and before [the lemma](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.197,0.6156,0.152,0.0158&WID=9000&CVT=JPEG) of the first scholion.
+The first interesting thing we noticed is that there is an identical athetesis mark before [the line](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.435,0.5143,0.439,0.0293&WID=9000&CVT=JPEG) in the main text and before [the lemma](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.197,0.6156,0.152,0.0158&WID=9000&CVT=JPEG) of the first scholion.
 
 [The scholion itself](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.221,0.6171,0.526,0.1269&WID=9000&CVT=JPEG) reads:
 
