@@ -1,8 +1,8 @@
 #An Hesiodic verse?
 
-This week we (Zachary David Sowerby & Bart Bijvoets) worked on [folio 311 *verso* of the Venetus A manuscript](http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA311VN-0813) during the [2016 Homer Multitext Seminar](http://homermultitext.github.io/summerseminar2016/). This folio contains *Iliad* 24.30-54 and features scholia which we digitally catalogued. We studied two of these scholia in detail and presented our findings during the Seminar. This is the culmination of our study.
+This week we (Zachary David Sowerby & Bart Bijvoets) worked on [folio 311 *verso* of the Venetus A manuscript](http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA311VN-0813) during the [2016 Homer Multitext Seminar](http://homermultitext.github.io/summerseminar2016/). This folio contains *Iliad* 24.30-54 and features scholia, which we digitally catalogued. Two of these scholia were commenting on the same line, which we therefore studied in detail. We present our findings here in this blog.
 
-The scholia refer to line 45, nested in the middle of Apollo's plea to the other Olympians to intervene and stop Achilles from desecrating the body of Hector:
+These two scholia comment on line 45, nested in the middle of Apollo's plea to the other Olympians to intervene and stop Achilles from desecrating the body of Hector:
 
    44 ὡς Ἀχιλεὺς, ἔλεον μὲν ἀπώλεσεν. οὐδέ οἱ αἰδὼς
 
@@ -10,24 +10,17 @@ The scholia refer to line 45, nested in the middle of Apollo's plea to the other
 
 *so has Achilles lost all pity, nor has he shame [45], which harms men greatly and profits them.* (A. T. Murray & W. F. Wyatt)
 
+The first interesting thing we noticed is that there is an identical mark before [the line](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.435,0.5143,0.439,0.0293&WID=9000&CVT=JPEG) in the main text and before [the lemma](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.197,0.6156,0.152,0.0158&WID=9000&CVT=JPEG) of the first scholion.
 
 
 
-<!-- ##*Iliad*, 24.45 -->
 
 
-*Iliad*, 24.45
 
-![*Iliad*, 24.45][l45]
 
-[l45]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.435,0.5143,0.439,0.0293&WID=9000&CVT=JPEG
+
 
 Main text: **γίνεται. ἥ τ' ἄνδρας μέγα σίνεται. ἠδ' ὀνίνησι·**
-
-![First lemma][l5]
-
-[l5]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.197,0.6156,0.152,0.0158&WID=9000&CVT=JPEG
-
 Lemma: **γίνεται ἥ τ' ἄνδρας:**
 
 ##First scholion
