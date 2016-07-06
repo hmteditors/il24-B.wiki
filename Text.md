@@ -40,7 +40,7 @@ As noted earlier, there is another scholion in the Venetus A commenting on the s
 
 τινὲς ἐδάσυναν τὸ ἡ δὲ ἵνα ἡ αιδῶς διττὴ ὑπάρχη ἡ μὲν βλαπτουσ*ει*· ἡ δὲ ὠφελοῦσα ουτ*ως* δὲ και Εὐριπιδ*ης* ἐξεδέξατο εἰπῶν διττὰς εἶναι αἰδοὺς δύναιτο δ' ἂν ἡ αυτὴ οῦσα πῇ μεν ὠφελιμος *εῖναι* πῇ δὲ βλαβερά ⁑
 
-> *Some others were aspirating the “ἡ δὲ” so that the shame has a double nature, one being harmful and one helpful. And so, also Euripides understood it thus, when he said that there is double shame. When there is only one shame, it is possible that it is sometimes helpful, and sometimes harmful.* (Our translation)
+> *Some others were aspirating the “ἡ δὲ” so that the shame has a double nature, being harmful and helpful. And so, also Euripides understood it thus, when he said that there is double shame. When there is only one shame, it is possible that it is sometimes helpful, and sometimes harmful.* (Our translation)
 
 This second, later scholion explains the nature of the debate surrounding this multiform. In one reading, as one word with a smooth breathing (ἠδὲ) it simply means “and,” implying two different kinds of shame, one harmful and the other helpful; with a rough breathing and separate words (ἡ δὲ), the concept of one shame with two simultaneous aspects is implied. This scholiast references Euripides' *Hippolytus*, 385, which discusses a single shame with a dual nature ("δισσαὶ δ᾽ εἰσίν," spoken by Phaedra).
 
