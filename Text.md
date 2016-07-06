@@ -20,7 +20,7 @@ The first interesting thing we noticed is that there is an identical athetesis m
 
 > *It is athetized because it has been transferred from the works of Hesiod by someone thinking that the sentence is incomplete. He has made something contradictory to the theme. For if the shame is harmful, logically Achilles would want to be entirely without shame. For in Hesiod, it is used proverbially. There it really makes sense, when shame sometimes confers benefit and sometimes harm. It is necessary to supply the word “ἐστίν” from without so that the line would be “οὐδέ οἱ αἰδώς ἐστί,” and the sentence is complete.* (Our translation)
 
-The scholiast starts by pointing out that this line doesn't belong to the *Iliad*, because it is from Hesiod, and he conjectures that the corruption was introduced by someone wanting to supply a verb for the previous line; furthermore, the scholiast explains why this line doesn't make sense here in the *Iliad*, based purely on content, and mentions that the line fits into the context of Hesiod's work. Finally, this scholion advises how the previous line ought to be interpreted to make it sensible, without the need for the addition of γίνεται and the subsequent Hesiod proverb which fills out the remainder of that line's meter.
+The scholiast starts by pointing out that this line doesn't belong to the *Iliad*, because it is from Hesiod, and he conjectures that the corruption was introduced by someone wanting to supply a verb for the previous line. Furthermore, the scholiast explains why this line doesn't make sense here in the *Iliad*, based purely on content; the line is a general statement, which is not directly relevant here. Then he mentions that the line fits into the context of Hesiod's work, which contains many proverbs. Finally, this scholion advises how the previous line ought to be interpreted to make it sensible, without the need for the addition of γίνεται and the subsequent Hesiod proverb which fills out the remainder of that line's meter.
 
 The language of the scholion, as well as the typical mark in front of it, seems to be Aristarchean, and it is not unlikely that the words are very similar to those written by Aristarchus himself. Even though the scholiast thinks this specific line does not belong to the Iliad, it is still kept in the main text. Dindorf does the same in his text edition of the *Iliad*: he keeps the line, but also marks it out by placing it between square brackets.
 
@@ -48,35 +48,7 @@ This second scholiast seems to be more even-handed than the first scholiast; the
 
 Another interesting thing is the fact that the text quoted in [the lemma](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.216,0.7432,0.105,0.015&WID=9000&CVT=JPEG) of this scholion has a rough breathing, whereas [the passage](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.759,0.5165,0.105,0.0195&WID=9000&CVT=JPEG) in the main text has a smooth breathing. The implication is that the scholiast had a different main text than the version of the Venetus A: a clear proof of a multitext.
 
-##Conclusion
+###Conclusion
+We have looked at two scholia on a single line in the Venetus A, with several interesting results. Undoubtedly there are many other comparable situations in this manuscript. Furthermore, it would be interesting to look at the same passage in other manuscripts as well and see if there are more scholia preserved on this line.
 
-
-
-
-<!--
-Main text: **γίνεται. ἥ τ' ἄνδρας μέγα σίνεται. ἠδ' ὀνίνησι·**
-Lemma: **γίνεται ἥ τ' ἄνδρας:**
-
-##First scholion
-
-![First quote][q1]
-
-[q1]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.778,0.497,0.112,0.021&WID=9000&CVT=JPEG
-
-Lemma: **ἡ δ' ὀνίνῃσι.*
-
-Text: **ἠδ' ὀνίνησι·**
-
-## What's significant?
-
-- First scholiast (Aristarchos?) knew the works of Hesiod
-- Scholia come from different scholiasts
-- In second scholion, evidence of differing textual sources
-- Intriguing possibilities for cause of intertextual reference
-
-## Where would you go next?
-
-- Search for lines common with those in other works
-- Search for multiforms in differing lemmata
-- Search for multiple lemmata referring to overlapping material on the same line
--->
+*Zachary David Sowerby & Bart Bijvoets*
