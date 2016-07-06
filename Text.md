@@ -2,7 +2,7 @@
 
 This week we (Zachary David Sowerby & Bart Bijvoets) worked on [folio 311 *verso* of the Venetus A manuscript](http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA311VN-0813) during the [2016 Homer Multitext Seminar](http://homermultitext.github.io/summerseminar2016/). This folio contains *Iliad* 24.30-54 and features scholia, which we digitally catalogued. Two of these scholia were commenting on the same line, which we therefore studied in detail. We present our findings here in this blog.
 
-These two scholia comment on line 45, nested in the middle of Apollo's plea to the other Olympians to intervene and stop Achilles from desecrating the body of Hector:
+These two scholia comment on line 45, nested in the middle of Apollo's plea to the other Olympians to intervene and stop Achilles from desecrating the body of Hector. Our manuscript reads:
 
 44 ὡς Ἀχιλεὺς, ἔλεον μὲν ἀπώλεσεν. οὐδέ οἱ αἰδὼς
 
@@ -40,6 +40,11 @@ As noted earlier, there is another scholion in the Venetus A commenting on the s
 
 > *Some others were aspirating the “ἡ δὲ” so that the shame has a double nature, one being harmful and one helpful. And so, also Euripides understood it thus, when he said that there is double shame. When there is only one shame, it is possible that it is sometimes helpful, and sometimes harmful.* (Our translation)
 
+Basically this scholion says that there are two ways of reading, depending on which breathing is chosing. With a smooth breathing (ἠδὲ) it simply means “and”; with a rough breathing (ἡ δὲ) the implication is that there are actually two different kinds of shame. This scholiast illustrates the latter by refering to Euripides *Hippolytus*, 385, where Phaedra is speaking about different kinds of shame.
+
+Interestingly, the text quoted in [the lemma](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.216,0.7432,0.105,0.015&WID=9000&CVT=JPEG) of this scholion, which has a rough breathing, is different from [the passage](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.759,0.5165,0.105,0.0195&WID=9000&CVT=JPEG) in the main text, which has a smooth breathing.
+
+
 
 
 <!--
@@ -48,25 +53,11 @@ Lemma: **γίνεται ἥ τ' ἄνδρας:**
 
 ##First scholion
 
-Dindorf 1925: [γίγνεται, ἥ τ' ἄνδρας μέγα σίνεται ἠδ' ὀνίνησιν.]
-
-
 ![First quote][q1]
 
 [q1]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.778,0.497,0.112,0.021&WID=9000&CVT=JPEG
 
-##Second scholion
-###Lemma vs Text
-
-![Second lemma][l6]
-
-[l6]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.216,0.7432,0.105,0.015&WID=9000&CVT=JPEG
-
-Lemma: **ἡ δ' ὀνίνῃσι.**
-
-![end of 24.45][t2]
-
-[t2]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.759,0.5165,0.105,0.0195&WID=9000&CVT=JPEG
+Lemma: **ἡ δ' ὀνίνῃσι.*
 
 Text: **ἠδ' ὀνίνησι·**
 
