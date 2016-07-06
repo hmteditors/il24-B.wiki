@@ -4,11 +4,11 @@ This week we (Zachary David Sowerby & Bart Bijvoets) worked on [folio 311 *verso
 
 These two scholia comment on line 45, nested in the middle of Apollo's plea to the other Olympians to intervene and stop Achilles from desecrating the body of Hector:
 
->44 ὡς Ἀχιλεὺς, ἔλεον μὲν ἀπώλεσεν. οὐδέ οἱ αἰδὼς
+44 ὡς Ἀχιλεὺς, ἔλεον μὲν ἀπώλεσεν. οὐδέ οἱ αἰδὼς
 
->45 γίνεται. ἥ τ' ἄνδρας μέγα σίνεται. ἠδ' ὀνίνησι·
+45 γίνεται. ἥ τ' ἄνδρας μέγα σίνεται. ἠδ' ὀνίνησι·
 
->*so has Achilles lost all pity, nor has he shame [45], which harms men greatly and profits them.* (A. T. Murray & W. F. Wyatt)
+> *so has Achilles lost all pity, nor has he shame [45], which harms men greatly and profits them.* (A. T. Murray & W. F. Wyatt)
 
 The first interesting thing we noticed is that there is an identical mark before [the line](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.435,0.5143,0.439,0.0293&WID=9000&CVT=JPEG) in the main text and before [the lemma](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.197,0.6156,0.152,0.0158&WID=9000&CVT=JPEG) of the first scholion.
 
@@ -16,7 +16,7 @@ The first interesting thing we noticed is that there is an identical mark before
 
 ἀθετεῖται ὅτι ἐκ τῶν Ησιόδου μετενήνεκται ὑπό τινος νομίσαντος ἐλλείπειν τον λόγον καὶ γὰρ τοῖς ὑποκειμένοις ἐναντιόν τι πεποίηκεν. εἰ γὰρ βλάπτ*ει* ἡ αιδως, εὔλογον Άχιλλεὺς ἀναιδέστατος βούλοιτο εἶναι· παρα μεν γὰρ Ησιοδῳ γνωμικως εκεῖ γὰρ ὄν τι λόχον ἔχει τῆς αιδοῦς ποτὲ μὲν ωφελίαν περιποιουσης ποτὲ δὲ βλάβην. δεῖ δὲ εξωθ*εν* προς ὑπακοῦσαι τὸ ἐστὶν ἵν ᾗ, οὐδέ οἱ αἰδώς ἐστὶ καὶ πλήρης ὁ λόγος ⁑
 
-*It is athetized because it has been transferred from the works of Hesiod by someone thinking that the sentence is incomplete. He has made something contradictory to the theme. For if the shame is harmful, logically Achilles would want to be entirely without shame. For in Hesiod, it is used proverbially. There it really makes sense, when shame sometimes confers benefit and sometimes harm. It is necessary to supply the word “ἐστίν” from without so that the line would be “οὐδέ οἱ αἰδώς ἐστί,” and the sentence is complete.* (Our translation)
+> *It is athetized because it has been transferred from the works of Hesiod by someone thinking that the sentence is incomplete. He has made something contradictory to the theme. For if the shame is harmful, logically Achilles would want to be entirely without shame. For in Hesiod, it is used proverbially. There it really makes sense, when shame sometimes confers benefit and sometimes harm. It is necessary to supply the word “ἐστίν” from without so that the line would be “οὐδέ οἱ αἰδώς ἐστί,” and the sentence is complete.* (Our translation)
 
 This lemma has a clear structure. It starts with pointing out that this line doesn't belong to the *Iliad*, because it is from Hesiod. Next it explains why this line doesn't make sense here in the *Iliad*. Then it continues why the line fits in Hesiod. Finally, this scholion comments that if you retain this line in the *Iliad*, how you should interpret it to make it sensible.
 
@@ -24,7 +24,7 @@ The Hesiodic line is *Works and Days*, 318:
 
 αἰδώς, ἥ τ' ἄνδρας μέγα σίνεται ἠδ' ὀνίνησιν·
 
-“shame, which greatly harms men and also benefits them” (Glenn W. Most, 2006)
+> *shame, which greatly harms men and also benefits them* (Glenn W. Most, 2006)
 
 
 
