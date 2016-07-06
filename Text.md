@@ -19,7 +19,7 @@ The first interesting thing we noticed is that there is an identical mark before
 
 
 
-
+<!--
 Main text: **γίνεται. ἥ τ' ἄνδρας μέγα σίνεται. ἠδ' ὀνίνησι·**
 Lemma: **γίνεται ἥ τ' ἄνδρας:**
 
@@ -29,7 +29,7 @@ Lemma: **γίνεται ἥ τ' ἄνδρας:**
 
 [B5]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.221,0.6171,0.526,0.1269&WID=9000&CVT=JPEG
 
-<!-- Dindorf 1925: [γίγνεται, ἥ τ' ἄνδρας μέγα σίνεται ἠδ' ὀνίνησιν.] -->
+Dindorf 1925: [γίγνεται, ἥ τ' ἄνδρας μέγα σίνεται ἠδ' ὀνίνησιν.]
 
 ἀθετεῖται ὅτι ἐκ τῶν Ησιόδου μετενήνεκται ὑπό τινος νομίσαντος ἐλλείπειν τον λόγον καὶ γὰρ τοῖς ὑποκειμένοις ἐναντιόν τι πεποίηκεν. εἰ γὰρ βλάπτ*ει* ἡ αιδως, εὔλογον Άχιλλεὺς ἀναιδέστατος βούλοιτο εἶναι· [...]
 
@@ -39,11 +39,9 @@ Lemma: **γίνεται ἥ τ' ἄνδρας:**
 
 “[...] For in Hesiod, it is used proverbially. There it really makes sense, when shame sometimes confers benefit and sometimes harm. It is necessary to supply the word "ἐστίν" from without so that the line would be "οὐδέ οἱ αἰδώς ἐστί," and the sentence is complete.”
 
-<!--
 ![First quote][q1]
 
 [q1]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.778,0.497,0.112,0.021&WID=9000&CVT=JPEG
--->
 
 ###Hesiod
 
@@ -91,3 +89,4 @@ Text: **ἠδ' ὀνίνησι·**
 - Search for lines common with those in other works
 - Search for multiforms in differing lemmata
 - Search for multiple lemmata referring to overlapping material on the same line
+-->
