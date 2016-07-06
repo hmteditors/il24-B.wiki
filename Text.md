@@ -48,7 +48,7 @@ Unlike the first scholiast, this second scholiast seems to be much more even-han
 
 Indeed, the second scholiast goes so far as to give the lemma to this scholion as the multiform, as compared to the line to which it refers. The 
 
-Another interesting thing is the fact that the text quoted in [the lemma](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.216,0.7432,0.105,0.015&WID=9000&CVT=JPEG) of this scholion has a rough breathing, whereas [the passage](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.759,0.5165,0.105,0.0195&WID=9000&CVT=JPEG) in the main text has a smooth breathing. The implication is that the scholiast had a different main text than the version of the Venetus A: a clear proof of a multiform.
+Another interesting thing is the fact that the text quoted in [the lemma](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.216,0.7432,0.105,0.015&WID=9000&CVT=JPEG) of this scholion has a rough breathing, whereas [the passage](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.759,0.5165,0.105,0.0195&WID=9000&CVT=JPEG) in the main text has a smooth breathing. The implication is that the scholiast had a different main text than the version of the Venetus A: a clear proof of a multitext.
 
 ##Conclusion
 
