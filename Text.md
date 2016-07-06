@@ -44,6 +44,8 @@ As noted earlier, there is another scholion in the Venetus A commenting on the s
 
 This second, later scholion explains the nature of the debate surrounding this multiform. In one reading, as one word with a smooth breathing (ἠδὲ) it simply means “and,” implying two different kinds of shame, one harmful and the other helpful; with a rough breathing and separate words (ἡ δὲ), the concept of one shame with two simultaneous aspects is implied. This scholiast references Euripides' *Hippolytus*, 385, which discusses a single shame with a dual nature ("δισσαὶ δ᾽ εἰσίν").
 
+Unlike the first scholiast, this second scholiast seems to be much more even-handed, presenting an overview of scholarly opinion and a brief history of the debate without directly presenting one version as preferred. (It is notable that the first scholiast, despite asserting a definitive 
+
 Interestingly, the text quoted in [the lemma](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.216,0.7432,0.105,0.015&WID=9000&CVT=JPEG) of this scholion, which has a rough breathing, is different from [the passage](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.759,0.5165,0.105,0.0195&WID=9000&CVT=JPEG) in the main text, which has a smooth breathing.
 
 
