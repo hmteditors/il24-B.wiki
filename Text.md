@@ -10,6 +10,8 @@ These two scholia comment on line 45, nested in the middle of Apollo's plea to t
 
 > *so has Achilles lost all pity, nor has he shame [45], which harms men greatly and profits them.* (A. T. Murray & W. F. Wyatt)
 
+###The first scholion
+
 The first interesting thing we noticed is that there is an identical mark before [the line](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.435,0.5143,0.439,0.0293&WID=9000&CVT=JPEG) in the main text and before [the lemma](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.197,0.6156,0.152,0.0158&WID=9000&CVT=JPEG) of the first scholion.
 
 [The scholion itself](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.221,0.6171,0.526,0.1269&WID=9000&CVT=JPEG) reads:
@@ -30,9 +32,13 @@ Apparently the scholiast was quite familiar with the works of Hesiod. The Hesiod
 
 *cf.* [...] οὐδέ οἱ αἰδὼς / γίνεται. ἥ τ' ἄνδρας μέγα σίνεται. ἠδ' ὀνίνησι· (msA, 311v)
 
+###The second scholion
 
+As noted earlier, there is another scholion in the Venetus A commenting on the same line. [The second scholion](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.225,0.7312,0.652,0.0398&WID=9000&CVT=JPEG) reads: 
 
+τινὲς ἐδάσυναν τὸ ἡ δὲ ἵνα ἡ αιδῶς διττὴ ὑπάρχη ἡ μὲν βλαπτουσ*ει*· ἡ δὲ ὠφελοῦσα ουτ*ως* δὲ και Εὐριπιδ*ης* ἐξεδέξατο εἰπῶν διττὰς εἶναι αἰδοὺς δύναιτο δ' ἂν ἡ αυτὴ οῦσα πῇ μεν ὠφελιμος *εῖναι* πῇ δὲ βλαβερά ⁑
 
+> *Some others were aspirating the “ἡ δὲ” so that the shame has a double nature, one being harmful and one helpful. And so, even Euripides understood it thus, when he said that there is double shame. When there is only one shame, it is possible that it is sometimes helpful, and sometimes harmful.* (Our translation)
 
 
 
@@ -50,15 +56,6 @@ Dindorf 1925: [γίγνεται, ἥ τ' ἄνδρας μέγα σίνεται �
 [q1]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.778,0.497,0.112,0.021&WID=9000&CVT=JPEG
 
 ##Second scholion
-
-![Second scholion][B6]
-
-[B6]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311VN-0813.tif&RGN=0.225,0.7312,0.652,0.0398&WID=9000&CVT=JPEG
-
-τινὲς ἐδάσυναν τὸ ἡ δὲ ἵνα ἡ αιδῶς διττὴ ὑπάρχη ἡ μὲν βλαπτουσ*ει*· ἡ δὲ ὠφελοῦσα ουτ*ως* δὲ και Εὐριπιδ*ης* ἐξεδέξατο εἰπῶν διττὰς εἶναι αἰδοὺς δύναιτο δ' ἂν ἡ αυτὴ οῦσα πῇ μεν ὠφελιμος *εῖναι* πῇ δὲ βλαβερά ⁑
-
-“Some others were aspirating the "ἡ δὲ" so that the shame has a double nature, one being harmful and one helpful. And so, even Euripides understood it thus, when he said that there is double shame. When there is only one shame, it is possible that it is sometimes helpful, and sometimes harmful.”
-
 ###Lemma vs Text
 
 ![Second lemma][l6]
