@@ -22,13 +22,11 @@ This scholion has a clear structure. It starts with pointing out that this line 
 
 The language of the scholion, as well as the typical mark in front of it, seems to be Aristarchean. It is not unlikely the source of this scholion goes back to Aristarchos himself. Even though the scholiast thinks this specific line does not belong to the Iliad, it is still kept in the main text. Dindorf does the same in his text edition of the *Iliad*: he keeps the line, but also marks it out by placing it between square brackets. 
 
-The Hesiodic line is *Works and Days*, 318:
+Apparently the scholiast was quite familiar with the works of Hesiod. The Hesiodic line he refers to is *Works and Days*, 318:
 
 αἰδώς, ἥ τ' ἄνδρας μέγα σίνεται ἠδ' ὀνίνησιν·
 
 > *shame, which greatly harms men and also benefits them* (Glenn W. Most, 2006)
-
-
 
 *cf.* [...] οὐδέ οἱ αἰδὼς / γίνεται. ἥ τ' ἄνδρας μέγα σίνεται. ἠδ' ὀνίνησι· (msA, 311v)
 
